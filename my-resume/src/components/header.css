@@ -1,0 +1,8 @@
+.abc{
+    color: aqua;
+}
+.abc:hover{
+    color: green;
+    margin-left:150px;
+    margin-right:150px;
+}
