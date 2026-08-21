@@ -8,7 +8,9 @@ import Demo from './components/Demo'
 function App() {
 
   return (
-    <h1>Shaurya</h1>
+    <>
+    <Demo />
+    </>
   )
 }
 
