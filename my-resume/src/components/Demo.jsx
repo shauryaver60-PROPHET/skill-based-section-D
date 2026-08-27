@@ -1,8 +1,9 @@
+import './Demo.css'
 function Demo(){
     return(
         <>
         <h1>Shaurya Verma</h1>
-        <p>Hey! its meeee</p>
+        <h2>Hey! its meeee</h2>
         </>
     );
 }
